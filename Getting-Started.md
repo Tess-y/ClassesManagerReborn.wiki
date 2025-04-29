@@ -3,7 +3,7 @@ For this guide we will be using the [Juggernaut Class from the FFC port](https:/
 # Understanding the class structure
 A basic class consists of an entry point which serves as the first card a player must take to spec into that class, and some number of class specific cards that are locked behind the entry point card.
 
-Juggernaut has the main card of "Juggernaut" which when taken gives access to see "Conditioning", "Size Matters", and "Armor Plating"
+Juggernaut has the main card of "Juggernaut" which when taken gives access to draw "Conditioning", "Size Matters", and "Armor Plating"
 ```mermaid
 graph TD;
 Juggernaut-->id1([Conditioning]);
@@ -11,7 +11,7 @@ Juggernaut-->id2([Size Matters]);
 Juggernaut-->id3([Armor Plating]);
 ```
 
-<sub>Note: more complicated classes may contain "Sub-Cass" cards. Which act like nested entry points allowing players to choice a specialization within their selected class. </sub>
+<sub>Note: more complicated classes may contain "Sub-Class" cards; which act like nested entry points allowing players to choose a specialization within their selected class. </sub>
 
 # Defining a class
 
