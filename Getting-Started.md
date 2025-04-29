@@ -1,7 +1,7 @@
 For this guide we will be using the [Juggernaut Class from the FFC port](https://github.com/Tess-y/FFC_Port/tree/6fc12b2e14b27d86912f652c91708bdc75a310f8/Cards/Juggernaut) as an example
 
 # Understanding the class structure
-A basic class consists of an entry point which servers as the first card a player must take to spec into that class, and some number of class specific cards that are locked behind the entry point card.
+A basic class consists of an entry point which serves as the first card a player must take to spec into that class, and some number of class specific cards that are locked behind the entry point card.
 
 Juggernaut has the main card of "Juggernaut" which when taken gives access to see "Conditioning", "Size Matters", and "Armor Plating"
 ```mermaid
