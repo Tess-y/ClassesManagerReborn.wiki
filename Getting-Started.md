@@ -46,7 +46,7 @@ The `Init` function is called automatically by CMR when it is ready to start reg
 
 <sub>We will go into detail about how the registration function works in the next section</sub>
 
-Once you have implemented the `ClassHandler` that is all you have to do. As long as your mod depends on CMR by adding `[BepInDependency("root.classes.manager.reborn")]` as an attribute on your `BaseUnityPlugin` CMR will find and instantiate any `ClassHandler`s your mod defines.
+Once you have implemented the `ClassHandler`, that is all you have to do. As long as your mod depends on CMR by adding `[BepInDependency("root.classes.manager.reborn")]` as an attribute on your `BaseUnityPlugin` CMR will find and instantiate any `ClassHandler`s your mod defines.
 
 # The `ClassesRegistry`
 The `ClassesRegistry` is the class that keeps track of all cards registered to CMR. While it is a complex and powerful tool, this guide will only cover the basics of how to use it.
