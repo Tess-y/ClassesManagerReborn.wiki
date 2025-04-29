@@ -15,9 +15,9 @@ Juggernaut-->id3([Armor Plating]);
 
 # Defining a class
 
-In-order for CMR to handle your class you need to register all of the class cards to it. This is done by implementing a `ClassHandler` for your class.
+In order for CMR to handle your class you need to register all of the class cards to it. This is done by implementing a `ClassHandler` for your class.
 
-<sub>Note: you will need some way to reference the `CardInfo`s of your class cards in-order to register them.</sub>
+<sub>Note: you will need some way to reference the `CardInfo`s of your class cards in order to register them.</sub>
 
 Juggurnaut's ClassHandler looks like this
 ```C#
@@ -41,12 +41,12 @@ Braking it down, the `name` string is added just as a convenient way for PFFC to
 
 The `Init` function is called automatically by CMR when it is ready to start registering class cards.
 * The `while` loop at the start of the function exists to ensure that the class cards are actually built before trying to register them. *(It is best practice to do this to ensure no errors occur in the registration of your class)*
-* The next line Informs the manager that "Juggernaut" is an entry point to a class.
-* The following 3 lines tell it that the cards "Conditioning", "Size Matters", and "Armor Plating" are each normal class cards that require "Juggernaut" in-order to see.
+* The next line informs the manager that "Juggernaut" is an entry point to a class.
+* The following 3 lines tell it that the cards "Conditioning", "Size Matters", and "Armor Plating" are each normal class cards that require "Juggernaut" in order to see.
 
 <sub>We will go into detail about how the registration function works in the next section</sub>
 
-Once you have implemented the `ClassHandler`, that is all you have to do. As long as your mod depends on CMR by adding `[BepInDependency("root.classes.manager.reborn")]` as an attribute on your `BaseUnityPlugin` CMR will find and instantiate any `ClassHandler`s your mod defines.
+Once you have implemented the `ClassHandler`, that is all you have to do. As long as your mod depends on CMR by adding `[BepInDependency("root.classes.manager.reborn")]` as an attribute on your `BaseUnityPlugin`, CMR will find and instantiate any `ClassHandler`s your mod defines.
 
 # The `ClassesRegistry`
 The `ClassesRegistry` is the class that keeps track of all cards registered to CMR. While it is a complex and powerful tool, this guide will only cover the basics of how to use it.
@@ -82,7 +82,7 @@ Adding cards to the Blacklist of a `ClassObject` locks the player out of having 
 Adding cards to the Whitelist of a `ClassObject` will lock the player out of having that class card if thy already have *any* class cards **not** contained on the list.
 
 # The `ClassNameMono`
-Finally in-order to give a visuall indication to the player that your card is part of a class, the `ClassNameMono` should be added to all of your class cards.
+Finally in order to give a visuall indication to the player that your card is part of a class, the `ClassNameMono` should be added to all of your class cards.
 
 The `className` field on it indicates the name of the class that the card is part of. If the card is an entry point to a class, the `className` should be left as the default value of "Class"
 
