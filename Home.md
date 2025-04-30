@@ -7,7 +7,15 @@ Full reference documentation detailing the breakdown of the functionality of the
 The following is an graph of [RS-Mind's Astronomer class](https://github.com/RS-Mind/rsclasses/blob/main/Classes/AstronomerClass.cs) to give you an idea of what a complex class might look like.
 
 ```mermaid
-graph TD;
+---
+config:
+  layout: elk
+  elk:
+    mergeEdges: true
+    nodePlacementStrategy: SIMPLE
+---
+
+graph LR
 A[Asterommer]
 A-->_1([Domain Extension])
 A-->_2([Faster Barriers])
