@@ -5,7 +5,7 @@ A basic class consists of an entry point which serves as the first card a player
 
 Juggernaut has the main card of "Juggernaut" which when taken gives access to draw "Conditioning", "Size Matters", and "Armor Plating"
 ```mermaid
-graph TD;
+graph LR;
 Juggernaut-->id1([Conditioning]);
 Juggernaut-->id2([Size Matters]);
 Juggernaut-->id3([Armor Plating]);
