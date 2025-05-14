@@ -1,4 +1,4 @@
-# Below is an auto-generated summary of the public classes and methods from the manager
+# Below is an auto-generated summary of the public classes and methods from the manager.
 
 # namespace `ClassesManagerReborn` 
 
@@ -6,14 +6,16 @@
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`class `[`ClassesManagerReborn::ClassCardHandler`](#classClassesManagerReborn_1_1ClassCardHandler) | A utillity class for registering classes from directly inside of unity. When put on cards it lets you configure how they should be added to the registry.
+`class `[`ClassesManagerReborn::ClassCardHandler`](#classClassesManagerReborn_1_1ClassCardHandler) | This is a utility class for registering classes from directly inside of Unity. When put on cards it lets you configure how they should be added to the registry.
 `class `[`ClassesManagerReborn::ClassesRegistry`](#classClassesManagerReborn_1_1ClassesRegistry) | This is the object that is used for registering cards, as well as for accessing cards that have already been registered.
-`class `[`ClassesManagerReborn::ClassHandler`](#classClassesManagerReborn_1_1ClassHandler) | Implement this class to have things happen during the class registration period Init is called at the start of the registration and PostInit is called once all Inits have finished.
-`class `[`ClassesManagerReborn::ClassObject`](#classClassesManagerReborn_1_1ClassObject) | A wrapper object for a class card that holds additional data on how it interacts with the manager
+`class `[`ClassesManagerReborn::ClassHandler`](#classClassesManagerReborn_1_1ClassHandler) | Implement this class to have things happen during the class registration period. Init is called at the start of the registration and PostInit is called once all Inits have finished.
+`class `[`ClassesManagerReborn::ClassObject`](#classClassesManagerReborn_1_1ClassObject) | This is a wrapper object for a class card that holds additional data on how it interacts with the manager.
 
 ## Members
 
 #### `enum `[`CardType`](#namespaceClassesManagerReborn_1a9579daa9f5bf22be1029c40151ee7157) 
+
+A set of flags used to inform the manager about the nature of a given card.
 
  Values                         | Descriptions                                
 --------------------------------|---------------------------------------------
@@ -22,9 +24,8 @@ SubClass            | The entry point of a subclass; normally, players can only 
 Branch            | Indicates a decision point on a card tree.
 Gate            | Indicates a card that locks other cards behind it.
 Card            | Indicates a card that is the last node in a branch.
-NonClassCard            | Marks a card that should be ingnored by cards that care about classes.
+NonClassCard            | Marks a card that should be ignored by cards that care about classes.
 
-A set of flags used to inform the manager about the nature of a given card.
 
 # class `ClassesManagerReborn::ClassCardHandler` 
 
@@ -33,7 +34,7 @@ class ClassesManagerReborn::ClassCardHandler
   : public MonoBehaviour
 ```  
 
-A utility class for registering classes from directly inside of unity When put on cards it lets you configure how they should be added to the registry.
+A utility class for registering classes from directly inside of Unity. When put on cards, it lets you configure how they should be added to the registry.
 
 ## Summary
 
@@ -41,18 +42,20 @@ A utility class for registering classes from directly inside of unity When put o
 --------------------------------|---------------------------------------------
 `public string `[`className`](#classClassesManagerReborn_1_1ClassCardHandler_1a759ce1caef334e522a1832d0f3013c24) | The Name of the class that this card belogs to
 `public `[`CardType`](#namespaceClassesManagerReborn_1a9579daa9f5bf22be1029c40151ee7157)` `[`cardType`](#classClassesManagerReborn_1_1ClassCardHandler_1a10aa312cf1af1a8e12edb90694d3cee2) | The type(s) of card that the manager should treat the card as
-`public int `[`maxAllowed`](#classClassesManagerReborn_1_1ClassCardHandler_1a9027b1033e326ad403826b2293bab289) | Used to set how many of the card a player can have. 0 for infinite
+`public int `[`maxAllowed`](#classClassesManagerReborn_1_1ClassCardHandler_1a9027b1033e326ad403826b2293bab289) | Used to set how many of the card a player can have. 0 for infinite.
 `public `[`RequirementsType`](#classClassesManagerReborn_1_1ClassCardHandler_1a6726a3da11fb6a7e9fbfe4315049cf95)` `[`requirementType`](#classClassesManagerReborn_1_1ClassCardHandler_1a2f77e79b4598de7b31b82bcd596850e8) | Configures how many cards are used as a prerequisite for this card.
-`public CardInfo `[`singleReq`](#classClassesManagerReborn_1_1ClassCardHandler_1abf3a241869647e6ded1f4a17eb402230) | The prerequisite card a player must have inorder to see this card
-`public CardInfo[] `[`listReq`](#classClassesManagerReborn_1_1ClassCardHandler_1a24afe6fba03d75a847d87fca079a7bf3) | A list prerequisite cards a player must have all of inorder to see this card
-`public CardInfo[] `[`multilistReq`](#classClassesManagerReborn_1_1ClassCardHandler_1a549a13d338d82227cdf9c5da8058a73f) | A list prerequisite cards a player must have some number of inorder to see this card"
+`public CardInfo `[`singleReq`](#classClassesManagerReborn_1_1ClassCardHandler_1abf3a241869647e6ded1f4a17eb402230) | The prerequisite card a player must have in order to see this card.
+`public CardInfo[] `[`listReq`](#classClassesManagerReborn_1_1ClassCardHandler_1a24afe6fba03d75a847d87fca079a7bf3) | A list of prerequisite cards a player must have all of in order to see this card.
+`public CardInfo[] `[`multilistReq`](#classClassesManagerReborn_1_1ClassCardHandler_1a549a13d338d82227cdf9c5da8058a73f) | A list of prerequisite cards a player must have some number of in order to see this card"
 `public int `[`multilistCount`](#classClassesManagerReborn_1_1ClassCardHandler_1a990ed0f9937873b2ad1a78c8294e28c1) | The total number of cards from the above list needed. (Dupilcates are allowed)
-`public CardInfo[] `[`whiteList`](#classClassesManagerReborn_1_1ClassCardHandler_1aa1f2e3696bf13326624d11e13df70c03) | If set will make players inleigable for this card if they have any class cards Not on this list
-`public CardInfo[] `[`blackList`](#classClassesManagerReborn_1_1ClassCardHandler_1a3a48dbef7ef29f868b071f04edcd103e) | If set will make players inleigable for this card if they have any class cards on this list
+`public CardInfo[] `[`whiteList`](#classClassesManagerReborn_1_1ClassCardHandler_1aa1f2e3696bf13326624d11e13df70c03) | If set will make players ineligible for this card if they have any class cards not on this list.
+`public CardInfo[] `[`blackList`](#classClassesManagerReborn_1_1ClassCardHandler_1a3a48dbef7ef29f868b071f04edcd103e) | If set will make players ineligible for this card if they have any class cards on this list.
 
 ## Members
 
 #### `enum `[`RequirementsType`](#classClassesManagerReborn_1_1ClassCardHandler_1a6726a3da11fb6a7e9fbfe4315049cf95) 
+
+An enum indicating which requirement schema to use.
 
  Values                         | Descriptions                                
 --------------------------------|---------------------------------------------
@@ -61,7 +64,6 @@ Single            | Indicates a single prerequisite for the card.
 List            | Indicates a list of prerequisites are needed for the card.
 MultiList            | Indicates some subset of a list for prerequisites are needed for the card.
 
-enum indicating which requirement schema to use
 
 # class `ClassesManagerReborn::ClassesRegistry` 
 
@@ -89,12 +91,12 @@ Implement this class to have things happen during the class registration period 
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public IEnumerator `[`Init`](#classClassesManagerReborn_1_1ClassHandler_1aeea25d610a1d1141b3af46c8f76c8fea)`()` | This is where the logic for registering your class cards with the manager should go. It is best practise to yeidl until you are sure all of your cardInfos actually exist.
-`public inline virtual IEnumerator `[`PostInit`](#classClassesManagerReborn_1_1ClassHandler_1a4b7260f5d83b6f3ed289b890c18e5d08)`()` | If you need any logic to run after All classes have been set up, It should be put here. In most cases this is unneeded.
+`public IEnumerator `[`Init`](#classClassesManagerReborn_1_1ClassHandler_1aeea25d610a1d1141b3af46c8f76c8fea)`()` | This is where the logic for registering your class cards with the manager should go. It is best practice to yield until you are sure all of your cardInfos actually exist.
+`public inline virtual IEnumerator `[`PostInit`](#classClassesManagerReborn_1_1ClassHandler_1a4b7260f5d83b6f3ed289b890c18e5d08)`()` | If you need any logic to run after all classes have been set up, It should be put here. In most cases this is unneeded.
 
 
 # class `ClassesManagerReborn::ClassObject` 
-A wraper object for a class card that holds addtional data on how it interacts with the manager
+A wrapper object for a class card that holds additional data on how it interacts with the manager.
 
 ## Summary
 
@@ -103,8 +105,8 @@ A wraper object for a class card that holds addtional data on how it interacts w
 `{property} [CardType] `[`type`](#classClassesManagerReborn_1_1ClassObject_1a2fdc0d797a2aaca8f1f56d9e58fe5af9) | The type(s) of the card
 `{property} List< CardInfo > `[`WhiteList`](#classClassesManagerReborn_1_1ClassObject_1a9a56100a15fabe2ed887e39389659ee3) | The list of Class or Subclass cards a player can have while still being eligible for this Class/Subclass.
 `{property} List< CardInfo > `[`BlackList`](#classClassesManagerReborn_1_1ClassObject_1aa9f45780c205ff0c9cf88d659ad6f655) | The list of extra cards that make a player unable to get this card.
-`public CardInfo `[`card`](#classClassesManagerReborn_1_1ClassObject_1a2100f07230e405469cca0c0e46689254) | The CardInfo of the associated card
-`public CardInfo[][] `[`RequiredClassesTree`](#classClassesManagerReborn_1_1ClassObject_1aab89c4a1bc20595131fa92dec3c79d89) | A nested list detailing all possible combinations of prerequisites for the card
+`public CardInfo `[`card`](#classClassesManagerReborn_1_1ClassObject_1a2100f07230e405469cca0c0e46689254) | The CardInfo of the associated card.
+`public CardInfo[][] `[`RequiredClassesTree`](#classClassesManagerReborn_1_1ClassObject_1aab89c4a1bc20595131fa92dec3c79d89) | A nested list detailing all possible combinations of prerequisites for the card.
 `public int `[`cap`](#classClassesManagerReborn_1_1ClassObject_1a2a484d4daab4e3af8588df51769440a2) | The total number of copies a player can have. (0 for infinite)
 `public inline `[`ClassObject`](#classClassesManagerReborn_1_1ClassObject)` `[`WhitelistAll`](#classClassesManagerReborn_1_1ClassObject_1a3a38049c6b0b9aefdb0c92b3df0cba67)`(bool value)` | Sets whether to act as if all cards are on the whitelist.
 `public inline `[`ClassObject`](#classClassesManagerReborn_1_1ClassObject)` `[`Whitelist`](#classClassesManagerReborn_1_1ClassObject_1a9e08ae42559f3ccd77efe70bbdb3acc6)`(CardInfo card)` | Adds a card to the whitelist.
@@ -122,7 +124,7 @@ A wraper object for a class card that holds addtional data on how it interacts w
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`class `[`ClassesManagerReborn::Util::ClassNameMono`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono) | Can be added to cards to add text to the lower right hand cornner.
+`class `[`ClassesManagerReborn::Util::ClassNameMono`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono) | Can be added to cards to add text to the lower right hand corner.
 
 # class `ClassesManagerReborn::Util::ClassNameMono` 
 
@@ -138,10 +140,10 @@ Can be added to cards to add text to the lower right hand cornner.
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `public string `[`className`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono_1aafe0571dc987b3bbdb4c6527c08fa722) | The text that will appear in the lower right hand corner of the card.
-`public Color `[`ClassDefult`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono_1a65285c58f122f620263bca3e8b1dcd9e) | The color the top 2 corners of Class cards will be (Black to disable)
-`public Color `[`SubClassDefult`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono_1ab836a0e33e19ba69f15a51b82e4bffbc) | The color the top 2 corners of SubClass cards will be (Black to disable)
-`public Color `[`color1`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono_1a1546da20e596796a97c307856d6b3660) | The color the top 2 corners of the card will be (Black for default)
-`public Color `[`color2`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono_1a71d5e8e31bbc87f7ba2294a43df035f0) | The color the bottom 2 corners of the card will be (Black for default)
+`public Color `[`ClassDefult`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono_1a65285c58f122f620263bca3e8b1dcd9e) | The color the top 2 corners of Class cards will be (Black to disable.)
+`public Color `[`SubClassDefult`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono_1ab836a0e33e19ba69f15a51b82e4bffbc) | The color the top 2 corners of SubClass cards will be (Black to disable.)
+`public Color `[`color1`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono_1a1546da20e596796a97c307856d6b3660) | The color the top 2 corners of the card will be (Black for default.)
+`public Color `[`color2`](#classClassesManagerReborn_1_1Util_1_1ClassNameMono_1a71d5e8e31bbc87f7ba2294a43df035f0) | The color the bottom 2 corners of the card will be (Black for default.)
 ---
 
 File generated by [Moxygen](https://sourcey.com/moxygen)
