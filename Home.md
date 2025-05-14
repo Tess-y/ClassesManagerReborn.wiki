@@ -1,8 +1,8 @@
 Welcome to the ClassesManagerReborn wiki!
 
-This will serve as a [quick-start guide](https://github.com/Tess-y/ClassesManagerReborn/wiki/Getting-Started) and documentation for the CMR
+This will serve as a [quick-start guide](https://github.com/Tess-y/ClassesManagerReborn/wiki/Getting-Started) and documentation for the CMR.
 
-Full reference documentation detailing the breakdown of the functionality of the manager can be found [here](https://github.com/Tess-y/ClassesManagerReborn/wiki/Reference-doc)
+Full reference documentation detailing the breakdown of the functionality of the manager can be found [here](https://github.com/Tess-y/ClassesManagerReborn/wiki/Reference-doc).
 
 The following is an graph of [RS-Mind's Astronomer class](https://github.com/RS-Mind/rsclasses/blob/main/Classes/AstronomerClass.cs) to give you an idea of what a complex class might look like.
 
